@@ -1,0 +1,24 @@
+╔══════════════════════════════════════════════════════════╗
+║                                                          ║
+║          📁 SAVE YOUR LOGO IMAGE HERE                    ║
+║                                                          ║
+║  File name:  servstacks-logo.png                         ║
+║  Location:   public/servstacks-logo.png                  ║
+║                                                          ║
+║  ✅ Logo code is already integrated in:                  ║
+║     - Navbar (header)                                    ║
+║     - Footer                                             ║
+║                                                          ║
+║  📋 Steps:                                               ║
+║     1. Right-click the logo image from chat              ║
+║     2. Save as "servstacks-logo.png"                     ║
+║     3. Place in the "public" folder                      ║
+║     4. Refresh browser (Ctrl + F5)                       ║
+║     5. Logo will appear automatically!                   ║
+║                                                          ║
+║  📐 Recommended size: 800x200px                          ║
+║  📄 Format: PNG with transparent background              ║
+║                                                          ║
+║  📖 See LOGO_SETUP_INSTRUCTIONS.md for details           ║
+║                                                          ║
+╚══════════════════════════════════════════════════════════╝
